@@ -1,0 +1,65 @@
+[
+  {
+    "username": "killbill",
+    "email": "killbill@gmail.com",
+    "first_name": "Bill",
+    "last_name": "Clinton",
+    "password": "12345678"
+  },
+  {
+    "username": "jane_smith",
+    "email": "jane_smith@gmail.com",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "password": "qwerty"
+  },
+  {
+    "username": "superman",
+    "email": "superman@dc.com",
+    "first_name": "Clark",
+    "last_name": "Kent",
+    "password": "krypton"
+  },
+  {
+    "username": "batman",
+    "email": "batman@gotham.com",
+    "first_name": "Bruce",
+    "last_name": "Wayne",
+    "password": "darkknight"
+  },
+  {
+    "username": "harry_potter",
+    "email": "harry_potter@hogwarts.com",
+    "first_name": "Harry",
+    "last_name": "Potter",
+    "password": "magicwand"
+  },
+  {
+    "username": "tony_stark",
+    "email": "tony_stark@starkindustries.com",
+    "first_name": "Tony",
+    "last_name": "Stark",
+    "password": "ironman"
+  },
+  {
+    "username": "wonderwoman",
+    "email": "wonderwoman@dc.com",
+    "first_name": "Diana",
+    "last_name": "Prince",
+    "password": "amazon"
+  },
+  {
+    "username": "peter_parker",
+    "email": "peter_parker@dailybugle.com",
+    "first_name": "Peter",
+    "last_name": "Parker",
+    "password": "spiderman"
+  },
+  {
+    "username": "luke_skywalker",
+    "email": "luke_skywalker@starwars.com",
+    "first_name": "Luke",
+    "last_name": "Skywalker",
+    "password": "forceawaken"
+  }
+]
